@@ -24,4 +24,14 @@ router.get('/', (req, res) => {
     return res.sendStatus(403)
 })
 
+router.post('/', (req, res) => {
+    console.log('WEBHOOK RECEIVED')
+    
+    const body = req.body
+
+    console.log(JSON.stringify(body, null, 2))
+
+    return res.status(200).send('EVENT_RECEIVED')
+})
+
 export default router
