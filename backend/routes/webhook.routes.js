@@ -38,7 +38,6 @@ router.post('/', async (req, res) => {
                 if (change.field !== 'leadgen') continue
 
                 const leadgenId = change.value.leadgen_id
-
                 console.log('Lead ID:', leadgenId)
 
                 // Fetch actual lead details from Meta
